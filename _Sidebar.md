@@ -1,28 +1,24 @@
-## 🧟 Bit Rot Wiki
+## 🧟 Bit Rot
+
+**[🏠 Home](Home)**
 
 ### 📋 Getting Started
-- [[Overview|Home]]
-- [[Minimum Requirements|Minimum-Requirements]]
-- [[Installation|Installation]]
-- [[Running the Game|Running-the-Game]]
+- [[Minimum Requirements]]
+- [[Manual Installation]]
+- [[Rot Engine]]
+  - [[Interactive Mode]]
+  - [[Command Line Mode]]
+- [[Controls and Keybinds]]
 
-### 🎮 Gameplay
-- [[Controls & Keybinds|Controls-and-Keybinds]]
-- [[Interactive Mode|Interactive-Mode]]
-- [[Command Line Mode|Command-Line-Mode]]
+### 📦 Building & Releasing
+- [[Building Executables]]
+- [[Linux AppImage]]
+- [[Windows Signing]]
+- [[Cloud Builds]]
 
-### 🛠️ Development
-- [[Rot Engine|Rot-Engine]]
-- [[Building Executables|Building-Executables]]
-- [[Linux AppImage|Linux-AppImage]]
-- [[Windows Signing|Windows-Signing]]
-- [[Cloud Builds|Cloud-Builds]]
-
-### ❓ Support
-- [[Troubleshooting|Troubleshooting]]
-- [[Contact|Contact]]
+### ❓ Help
+- [[Troubleshooting]]
+- [[Contact]]
 
 ---
-- [GitHub Repository](https://github.com/gustavokuklinski/bit-rot)
-- [Report an Issue](https://github.com/gustavokuklinski/bit-rot/issues)
-- [Discord](https://discord.gg/SK4s7V6mEZ)
+[Repository](https://github.com/gustavokuklinski/bit-rot) · [Issues](https://github.com/gustavokuklinski/bit-rot/issues) · [Releases](https://github.com/gustavokuklinski/bit-rot/releases) · [Discord](https://discord.gg/JC9hMgh3nF)
